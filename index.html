@@ -1,0 +1,59 @@
+
+// SpendWise Budget Tracker
+
+// 1. Variables
+let totalBudget = 0;
+let totalExpenses = 0;
+let remainingBalance = 0;
+
+// 2. Function to collect user input
+function collectBudgetInformation() {
+    totalBudget = Number(
+        prompt("Enter your total monthly budget in KSh:")
+    );
+
+    totalExpenses = Number(
+        prompt("Enter your total expenses in KSh:")
+    );
+
+    if (
+        !Number.isFinite(totalBudget) ||
+        !Number.isFinite(totalExpenses) ||
+        totalBudget < 0 ||
+        totalExpenses < 0
+    ) {
+        console.log("Error: Please enter valid positive numbers.");
+        return false;
+    }
+
+    return true;
+}
+
+// 3. Function to calculate remaining balance
+function calculateBalance(budget, expenses) {
+    return budget - expenses;
+}
+
+// 4. Function to display results
+function displayResults() {
+    remainingBalance = calculateBalance(
+        totalBudget,
+        totalExpenses
+    );
+
+    console.log("===== SpendWise Budget Report =====");
+    console.log("Total Budget: KSh " + totalBudget);
+    console.log("Total Expenses: KSh " + totalExpenses);
+    console.log("Remaining Balance: KSh " + remainingBalance);
+
+    if (remainingBalance >= 0) {
+        console.log("Status: You are within your budget.");
+    } else {
+        console.log("Status: You have exceeded your budget.");
+    }
+}
+
+// 5. Run the application
+if (collectBudgetInformation()) {
+    displayResults();
+}
