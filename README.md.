@@ -1,0 +1,73 @@
+
+# SpendWise - Personal Budget Tracker
+
+## Project Description
+
+SpendWise is a personal budget tracking application designed to help users manage their money, record expenses, calculate their remaining balance, and monitor their spending.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- GitHub
+
+## JavaScript Concepts Implemented
+
+This project uses JavaScript concepts learned during Week 6:
+
+- Variables
+- Data types
+- User input using prompt()
+- Mathematical calculations
+- Conditional statements (if/else)
+- Reusable functions
+- Console output using console.log()
+
+## How Variables Are Used
+
+Variables store important budgeting information:
+
+- totalBudget stores the user's monthly budget.
+- totalExpenses stores the user's total expenses.
+- remainingBalance stores the money remaining after expenses.
+
+## How User Input Is Collected
+
+The application uses JavaScript prompt() to ask users to enter their monthly budget and total expenses.
+
+The Number() function converts the entered values into numbers for calculations.
+
+## How Calculations Are Performed
+
+The application calculates the remaining balance using:
+
+remainingBalance = totalBudget - totalExpenses;
+
+It also checks whether the user is within or above their budget.
+
+## How Functions Organize the Code
+
+The project uses reusable functions:
+
+1. collectBudgetInformation() collects and validates user input.
+2. calculateBalance() calculates the remaining balance.
+3. displayResults() displays the budget report in the browser console.
+
+## How to Run the Project
+
+1. Open index.html in a web browser.
+2. Enter your monthly budget when prompted.
+3. Enter your total expenses.
+4. Open the browser Developer Tools.
+5. Select Console to view the budget report.
+
+## GitHub Repository
+
+Repository Name: SpendWise
+
+Repository URL: ADD YOUR GITHUB REPOSITORY LINK
+
+## Author
+
+SpendWise Project - 2026
